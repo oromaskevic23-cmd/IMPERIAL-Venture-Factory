@@ -1,0 +1,19 @@
+# UAE agentic AI — public-source register
+Date: 2026-11-29. PUBLIC-SAFE: official public information only. Research, not an offer, supplier registration, partnership announcement, tender qualification or product certification.
+
+| Public source | Verified observation | Boundary |
+|---|---|---|
+| [UAE Cabinet, WAM, 25 Nov 2026](https://www.wam.ae/en/article/c3fmbd5-uae-cabinet-chaired-mohammed-bin-rashid-approves) | Cabinet approved FedAI as a secure sovereign government technical ecosystem. | No external provider admission inferred. |
+| [Official announcement, 27 Nov 2026](https://hamdan.ae/en/latest-news/6041?cat=latest+news&page=1) | UAE announced the initial FedAI partner cohort. | Not an invitation to an unlisted company. |
+| [WAM, 27 Nov 2026](https://www.wam.ae/en/article/c3gt65y-presence-mansour-bin-zayed-uae-government-launches) | Nine technology companies are partnering on federal workforce Agentic AI skills. | Separate initiative from FedAI cohort. |
+| [UAE Ministry of Finance, Federal Supplier Register](https://mof.gov.ae/en/services/register-suppliers-in-the-federal-supplier-register/) | Foreign companies without a local branch may apply; foreign supplier documentation includes tax registration and embassy-attested establishment certificate. | Actual eligibility, approval and tender-specific conditions must be verified. |
+| [Dubai eSupply](https://esupply.dubai.gov.ae/web/) | Official Dubai government tender portal. | No specific suitable open tender confirmed in this cycle. |
+| [Dubai Chamber of Digital Economy, Business Matching](https://www.dubaichamberdigital.com/en/business-matching-) | Public business matching service connects companies with investors, partners and customers. | Acceptance and fees not assessed; no contact made. |
+| [WAM, Chamber AI Hub, 27 Oct 2026](https://www.wam.ae/en/article/17hu2lh-dubai-chambers-launches-world%E2%80%99s-first-chamber-led) | Dubai Chambers launched a marketplace for specialized agentic AI solutions. | Seller onboarding, eligibility, fees and listings unverified. |
+| [e&, 19 Jan 2026](https://www.eand.com/en/news/19-jan-26-eand-and-ibm-unveil-enterprise-grade-agentic-ai.html) | e& and IBM announced collaboration on enterprise agentic AI, starting in risk, policy and compliance. | Market signal and incumbent competition, not purchase intent. |
+| [IBM, 10 Sep 2026](https://mea.newsroom.ibm.com/starlink-leverages-ibm-bob-and-watsonx-orchestrate?lnk=hprc2ae) | IBM and StarLink announced purchase-order automation collaboration. | Adjacent workflow, not identical to invoice exception review. |
+| [Inception, 3 Mar 2025](https://inceptionai.ai/2025/03/03/inception-and-scale-ai/index.html) | Inception and Scale AI announced industry-focused AI collaboration including evaluation datasets. | No open procurement opportunity or relationship inferred. |
+| [Create AI Agents Championship](https://www.dubaichambers.com/en/web/dubai-chamber-of-digital-economy/create-ai-agents) | Organizer lists USD 150,000 grants for category winners, English submissions, no entry fee, and a fully working agent for finalists. | No award, eligibility decision or submission status inferred. Verify portal-specific instructions. |
+
+## Evidence boundaries
+These are public statements by the named organizations. No independent validation of their performance metrics, actual willingness to purchase, funding availability to a particular applicant, or specific tender award has been established. No source code, proprietary sales strategy, private contacts, internal evidence, owner data, or financial information is included. No outreach, application, expenditure or registration performed.
